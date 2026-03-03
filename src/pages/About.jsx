@@ -1,4 +1,4 @@
-import { skills, /* experiences,*/ socialLinks } from "../constants";
+import { skills, socialLinks } from "../constants";
 import { Link } from "react-router-dom";
 import { arrow } from "../assets/icons";
 import "react-vertical-timeline-component/style.min.css";
